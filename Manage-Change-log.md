@@ -6,7 +6,9 @@ $ echo "Added new feature" > news/123.feature
 
 ## Check draft
 
+```sh
 $ poetry run towncrier --draft
+```
 
 ## Generate CHANGELOG.rst
 
